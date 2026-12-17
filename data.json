@@ -1,10 +1,10 @@
 {
   "season": "20252026",
   "gameType": 3,
-  "lastUpdated": "2026-12-17T04:02:14.807Z",
+  "lastUpdated": "2026-12-17T12:09:32.738Z",
   "players": {
     "McDavid": {
-      "pts": 6,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -12,7 +12,7 @@
       "team": "EDM"
     },
     "MacKinnon": {
-      "pts": 15,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -20,7 +20,7 @@
       "team": "COL"
     },
     "Rantanen": {
-      "pts": 7,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -28,7 +28,7 @@
       "team": "DAL"
     },
     "Makar": {
-      "pts": 5,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -36,7 +36,7 @@
       "team": "COL"
     },
     "Kaprizov": {
-      "pts": 15,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -44,7 +44,7 @@
       "team": "MIN"
     },
     "Kucherov": {
-      "pts": 6,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -52,7 +52,7 @@
       "team": "TBL"
     },
     "Necas": {
-      "pts": 13,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -60,7 +60,7 @@
       "team": "CAR"
     },
     "Suzuki": {
-      "pts": 16,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -68,7 +68,7 @@
       "team": "MTL"
     },
     "Caufield": {
-      "pts": 13,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -76,7 +76,7 @@
       "team": "MTL"
     },
     "Robertson": {
-      "pts": 8,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -84,7 +84,7 @@
       "team": "DAL"
     },
     "Aho": {
-      "pts": 12,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -92,7 +92,7 @@
       "team": "CAR"
     },
     "Hyman": {
-      "pts": 2,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -100,7 +100,7 @@
       "team": "EDM"
     },
     "Hagel": {
-      "pts": 8,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -108,7 +108,7 @@
       "team": "TBL"
     },
     "Svechnikov": {
-      "pts": 11,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -116,7 +116,7 @@
       "team": "CAR"
     },
     "Demidov": {
-      "pts": 9,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -124,7 +124,7 @@
       "team": "MTL"
     },
     "Bouchard": {
-      "pts": 7,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -132,7 +132,7 @@
       "team": "EDM"
     },
     "Marner": {
-      "pts": 29,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -140,7 +140,7 @@
       "team": "TOR"
     },
     "Crosby": {
-      "pts": 5,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -148,7 +148,7 @@
       "team": "PIT"
     },
     "Stone": {
-      "pts": 12,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -156,7 +156,7 @@
       "team": "VGK"
     },
     "Eichel": {
-      "pts": 22,
+      "pts": 0,
       "otPts": 2,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -164,7 +164,7 @@
       "team": "VGK"
     },
     "Thompson": {
-      "pts": 15,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -172,7 +172,7 @@
       "team": "BUF"
     },
     "Stutzle": {
-      "pts": 1,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -180,7 +180,7 @@
       "team": "OTT"
     },
     "Batherson": {
-      "pts": 4,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -188,7 +188,7 @@
       "team": "OTT"
     },
     "Guenther": {
-      "pts": 5,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -196,7 +196,7 @@
       "team": "UTA"
     },
     "Savoie": {
-      "pts": 1,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -204,7 +204,7 @@
       "team": "EDM"
     },
     "Slafkovsky": {
-      "pts": 12,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -212,7 +212,7 @@
       "team": "MTL"
     },
     "Ehlers": {
-      "pts": 18,
+      "pts": 0,
       "otPts": 2,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -220,7 +220,7 @@
       "team": "CAR"
     },
     "Konecny": {
-      "pts": 5,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -228,7 +228,7 @@
       "team": "PHI"
     },
     "Schmaltz": {
-      "pts": 4,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -236,7 +236,7 @@
       "team": "UTA"
     },
     "Dahlin": {
-      "pts": 14,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -244,7 +244,7 @@
       "team": "BUF"
     },
     "Hutson": {
-      "pts": 16,
+      "pts": 0,
       "otPts": 2,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -252,7 +252,7 @@
       "team": "MTL"
     },
     "Johnston": {
-      "pts": 6,
+      "pts": 0,
       "otPts": 1,
       "recentPts": 0,
       "recentOtPts": 0,
@@ -260,7 +260,7 @@
       "team": "DAL"
     },
     "Guentzel": {
-      "pts": 8,
+      "pts": 0,
       "otPts": 0,
       "recentPts": 0,
       "recentOtPts": 0,
